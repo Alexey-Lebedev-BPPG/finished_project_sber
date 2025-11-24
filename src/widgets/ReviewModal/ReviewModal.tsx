@@ -19,7 +19,7 @@ const initialState: ReviewState = {
 };
 
 const submitReview = async (prevState: ReviewState, formData: FormData) => {
-  const reviewText = formData.get('review') as string;
+  const reviewText = formData.get('reviewText') as string;
 
   if (!reviewText?.trim()) {
     return {
